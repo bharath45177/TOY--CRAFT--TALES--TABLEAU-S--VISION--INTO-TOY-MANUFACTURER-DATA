@@ -1,0 +1,2 @@
+# TOY--CRAFT--TALES--TABLEAU-S--VISION--INTO-TOY-MANUFACTURER-DATA
+ToyCraft Tales is a data visualization and business intelligence project developed using Tableau to analyze toy sales, customer preferences, and business performance. The project transforms raw sales data into interactive dashboards and visual reports, helping users understand trends, product demand, profit analysis, and regional sales .
